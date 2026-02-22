@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    // --- コンパイル後の JavaScript をどこに出力するか ---
+    "outDir": "./dist",
+
+    // --- どのバージョンの JavaScript に変換するか ---
+    // ES2022 は Node.js 18+ で十分サポートされている
+    "target": "ES2022",
+
+    // --- モジュールシステムの指定 ---
+    // Node.js のネイティブモジュール解決を使う
+    "module": "Node16",
+    "moduleResolution": "Node16",
+
+    // --- 型チェックを厳密にする ---
+    // バグを未然に防ぐために strict モードを有効化
+    "strict": true,
+
+    // --- ソースマップを生成する ---
+    // デバッグ時に TypeScript のどの行でエラーが起きたか追跡できる
+    "sourceMap": true,
+
+    // --- CommonJS との相互運用 ---
+    "esModuleInterop": true,
+
+    // --- 宣言ファイルを生成しない（学習用なので不要）---
+    "declaration": false
+  },
+  // --- コンパイル対象のディレクトリ ---
+  "include": ["src/**/*"]
+}

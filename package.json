@@ -1,0 +1,13 @@
+{
+  "name": "sandbox-webserver",
+  "version": "1.0.0",
+  "description": "TCPソケットから自作するWebサーバー（学習用）",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  }
+}

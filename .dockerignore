@@ -1,0 +1,9 @@
+# Docker ビルド時にコンテナに送らないファイルを指定する。
+# .gitignore と同じ仕組み。
+# これにより、ビルドコンテキストが軽くなり、ビルドが高速化する。
+
+node_modules
+dist
+*.md
+.git
+.gitignore
